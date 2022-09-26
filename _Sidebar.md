@@ -1,5 +1,5 @@
 ### Flutter 사용 Tip
-
+* [Flutter Upgrade](https://github.com/Double-Kei/CollaboProject/wiki/Flutter-CLI)
 
 ### 사용 가이드
 
