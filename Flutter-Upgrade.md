@@ -1,11 +1,11 @@
 * Flutter Upgrade
-  1. Flutter Channel 확인 
+  1. Check Flutter Channel
     - 특별한 경우를 제외하고 Stable 채널에 등록된 버전을 사용한다. 
     - 지원하는 Channel : master, dev, beta, stable
         ```console
         > flutter channel
         ```
-  2. Flutter Channel 변경
+  2. Change Flutter Channel
         ```console
         > flutter channel [채널명]
         ```
