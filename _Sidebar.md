@@ -3,7 +3,7 @@
 * [Migrate to Flutter 3.0](https://github.com/Double-Kei/CollaboProject/wiki/Migration-to-Flutter-3.0)
 
 ### Class
-* [BottomNavigatorBar]()
+* [BottomNavigatorBar](https://github.com/Double-Kei/CollaboProject/wiki/BottomNavigatorBar)
 
 ### Using Guide
 
