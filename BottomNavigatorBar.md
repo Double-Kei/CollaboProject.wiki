@@ -1,5 +1,5 @@
 ### Property
-1. BottomNavigatorBar should be created as StatefulWidget because the screen needs to be rebuilt every time the category item created at the bottom is clicked. 
+1. BottomNavigatorBar should be created as **StatefulWidget** because the screen needs to be rebuilt every time the category item created at the bottom is clicked. 
 2. When a category is clicked on the page, the onTap method is executed with the category index as a parameter and the category screen is changed.
 
 
