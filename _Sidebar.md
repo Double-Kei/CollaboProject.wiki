@@ -12,6 +12,7 @@
 *
 
 ### Minutes of Meeting (MOM)
+* [2022.10.25](https://github.com/Double-Kei/CollaboProject/wiki/2022.10.25)
 * [2022.10.18](https://github.com/Double-Kei/CollaboProject/wiki/2022.10.18)
 * [2022.10.11](https://github.com/Double-Kei/CollaboProject/wiki/2022.10.11)
 * [2022.10.04](https://github.com/Double-Kei/CollaboProject/wiki/2022.10.04)
